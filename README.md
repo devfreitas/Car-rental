@@ -33,7 +33,7 @@ dotnet ef database update
 
 ### 4. Rodar a Aplicação
 ```bash
-dotnet run --project CP2/CP2.csproj
+dotnet run --project Car-rental/CP2.csproj
 ```
 Acesse a documentação interativa em: `http://localhost:5005/swagger` (ou porta exibida no console).
 
