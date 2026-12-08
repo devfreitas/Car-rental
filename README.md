@@ -1,6 +1,6 @@
-# CP2 - Locadora de Carros com API REST
+# Locadora de Carros com API REST
 
-Esta é a Checkpoint 2 (CP2) desenvolvida em ASP.NET Core Web API. O objetivo do projeto é gerenciar uma frota de veículos e fornecer um simulador de custos de locação com lógica de descontos progressivos, utilizando **Oracle Database** e **Entity Framework Core**.
+Desenvolvida em ASP.NET Core Web API. O objetivo do projeto é gerenciar uma frota de veículos e fornecer um simulador de custos de locação com lógica de descontos progressivos, utilizando **Oracle Database** e **Entity Framework Core**.
 
 ## Tecnologias Utilizadas
 - **Framework:** ASP.NET Core 10.0
@@ -89,7 +89,3 @@ O cálculo do valor total da locação segue as seguintes regras de desconto bas
 - `Data/`: Contexto do Entity Framework (`AppDbContext`).
 - `Models/`: Entidades persistidas no banco de dados.
 - `DTOs/`: Objetos de transferência para requisições e respostas.
-
----
-**Repositório do Projeto:** [Repositório](https://github.com/devfreitas/Checkpoint2.NET)
-**Desenvolvido por:** [DevFreitas](https://github.com/devfreitas)
